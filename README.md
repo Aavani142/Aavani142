@@ -1,7 +1,7 @@
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C7E&width=435&lines=Hello+World!;I'm+Aavani;Welcome+to+my+Profile!)
 
-#  B.Tech IT Student |  Web Developer |  Passionate about Tech & Problem Solving<br><br>I'm a second-year engineering student with a love for building clean, user-focused web applications. I enjoy creating solutions that are not only functional but also meaningful. Whether it's a simple landing page or a smart AI-powered platform — I love learning by doing.<br><br><br><br><br> 
+#  B.Tech IT Student |  Web Developer |  Passionate about Tech & Problem Solving<br><br>I'm a third-year engineering student with a love for building clean, user-focused web applications. I enjoy creating solutions that are not only functional but also meaningful. Whether it's a simple landing page or a smart AI-powered platform — I love learning by doing.<br><br><br><br><br> 
 
 
 # 💻 Tech Stack:
