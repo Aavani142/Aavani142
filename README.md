@@ -1,6 +1,6 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Aavani+%F0%9F%91%8B;Full-stack+web+developer;I+build+things+people+actually+use)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F75C7E&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Aavani;Full-stack+web+developer;I+build+things+people+actually+use)
 
 **B.Tech IT student · Web developer**
 
@@ -10,23 +10,37 @@
 
 I like building clean, useful web apps, from a landing page for a clinic to a 3D café you can walk around in with friends. I learn by shipping: most of what's below is live and you can try it.
 
-- 🔨 **Right now:** building a CRM for a counselling clinic with Next.js, React and Supabase: leads, bookings, sessions, reminders and a dashboard for psychologists.
-- 🌱 **Learning:** PostgreSQL and row-level security, 3D on the web with Three.js, and machine learning in Python.
-- 💬 **Ask me about:** React, Next.js, Supabase, or turning an idea into a working product.
+- **Right now:** building [Kappiness CRM](https://github.com/Kappiness111/kappiness-crm), the CRM a counselling clinic runs on, with Next.js, React and Supabase.
+- **Learning:** PostgreSQL and row-level security, 3D on the web with Three.js, and machine learning in Python.
+- **Ask me about:** React, Next.js, Supabase, or turning an idea into a working product.
 
-## ✨ Featured projects
+## Featured projects
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| **[Kappiness CRM](https://github.com/Kappiness111/kappiness-crm)** | The CRM a counselling clinic runs on: leads, follow-up calls, booking, reminders, sessions and client records for staff, plus a dashboard for psychologists with session notes, follow-ups, leave and incentives. | Next.js, React, Supabase, PostgreSQL |
 | **[Eaveslight](https://github.com/Aavani142/eaveslight)** · [live](https://eaveslight.vercel.app) | A 3D café you can walk into with other people: order from the staff, sit together, chat and play games. | React Three Fiber, TypeScript, Supabase |
 | **[AirSlides](https://github.com/Aavani142/AirSlides)** · [live](https://airslides.vercel.app) | Present slides with your hand: wave to change slides, point for a laser, pinch to draw. Runs fully in the browser. | React, Vite, MediaPipe, PDF.js |
 | **[CampusFix AI](https://github.com/Aavani142/CampusFix--AI)** · [live](https://campusfix-ai.web.app) | Students report campus issues anonymously, with real-time updates and AI-assisted complaint handling. | React, Firebase, AI |
 | **[CertiFlow](https://github.com/Aavani142/CertiFlow)** · [live](https://certiflow-f7ni.onrender.com/) | Generates personalised certificates from an Excel sheet and uploads them straight to Google Drive. | Node.js, Google APIs |
-| **[GrantMatch](https://github.com/Aavani142/grantmatch)** · [live](https://grantmatch-xgg6.onrender.com/) | Finds scholarships and fee waivers a student is eligible for. | JavaScript, Node.js |
 | **[KNEEV Orthopaedics](https://github.com/Aavani142/kneev-orthopaedics)** · [live](https://kneev-orthopaedics.vercel.app) | Google Ads landing page for a clinic, with WhatsApp enquiries and conversion tracking. | React, Vite, Tailwind, Framer Motion |
 | **[Loan Approval Prediction](https://github.com/Aavani142/Loan_Approval_PredictionML)** | A machine learning model that predicts loan approval. | Python, Jupyter |
 
-## 💻 Tech stack
+### More things I've built
+
+[Portfolio](https://github.com/Aavani142/Portfolio) ([live](https://portfolio-vert-iota-63.vercel.app)) ·
+[Madam Meals](https://github.com/Aavani142/MADAM-MEALS) ([live](https://madam-meals.vercel.app)) ·
+[BrightNest](https://github.com/Aavani142/BrightNest) ([live](https://bright-nest-teal.vercel.app)) ·
+[Amazon Clone](https://github.com/Aavani142/Amazon-Clone) ([live](https://amazon-clone-zeta-kohl-84.vercel.app)) ·
+[Simon Says](https://github.com/Aavani142/SIMON_SAYS) ([live](https://simon-says-wheat-mu.vercel.app)) ·
+[Craft the Draft](https://github.com/Aavani142/CRAFT-THE-DRAFT-TAILWIND-CSS) ·
+[Note Manager](https://github.com/Aavani142/note-manager) ·
+[Task Planner](https://github.com/Aavani142/task-planner) ·
+[Tic-Tac-Toe](https://github.com/Aavani142/TIC-TAC-TOE) ·
+[Brownian Tree](https://github.com/Aavani142/Brownian_tree) ·
+[BST, Sorting & Hash Table in C](https://github.com/Aavani142/Binary-Search-Tree-Sorting-Hash-Table)
+
+## Tech stack
 
 **Languages**
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
@@ -55,7 +69,7 @@ I like building clean, useful web apps, from a landing page for a clinic to a 3D
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📊 GitHub stats
+## GitHub stats
 
 <div align="center">
 
