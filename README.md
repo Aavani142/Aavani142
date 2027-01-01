@@ -73,15 +73,11 @@ I like building clean, useful web apps, from a landing page for a clinic to a 3D
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Aavani142&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aavani142&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aavani142&theme=tokyonight" alt="GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aavani142&theme=tokyonight" alt="Top languages" />
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=Aavani142&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=Aavani142&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-</div>
-
-<div align="center">
-
-[![Profile views](https://visitcount.itsvg.in/api?id=Aavani142&icon=0&color=0)](https://visitcount.itsvg.in)
+<img src="https://komarev.com/ghpvc/?username=Aavani142&label=Profile%20views&color=F75C7E&style=flat" alt="Profile views" />
 
 </div>
