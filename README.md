@@ -26,20 +26,6 @@ I like building clean, useful web apps, from a landing page for a clinic to a 3D
 | **[KNEEV Orthopaedics](https://github.com/Aavani142/kneev-orthopaedics)** · [live](https://kneev-orthopaedics.vercel.app) | Google Ads landing page for a clinic, with WhatsApp enquiries and conversion tracking. | React, Vite, Tailwind, Framer Motion |
 | **[Loan Approval Prediction](https://github.com/Aavani142/Loan_Approval_PredictionML)** | A machine learning model that predicts loan approval. | Python, Jupyter |
 
-### More things I've built
-
-[Portfolio](https://github.com/Aavani142/Portfolio) ([live](https://portfolio-vert-iota-63.vercel.app)) ·
-[Madam Meals](https://github.com/Aavani142/MADAM-MEALS) ([live](https://madam-meals.vercel.app)) ·
-[BrightNest](https://github.com/Aavani142/BrightNest) ([live](https://bright-nest-teal.vercel.app)) ·
-[Amazon Clone](https://github.com/Aavani142/Amazon-Clone) ([live](https://amazon-clone-zeta-kohl-84.vercel.app)) ·
-[Simon Says](https://github.com/Aavani142/SIMON_SAYS) ([live](https://simon-says-wheat-mu.vercel.app)) ·
-[Craft the Draft](https://github.com/Aavani142/CRAFT-THE-DRAFT-TAILWIND-CSS) ·
-[Note Manager](https://github.com/Aavani142/note-manager) ·
-[Task Planner](https://github.com/Aavani142/task-planner) ·
-[Tic-Tac-Toe](https://github.com/Aavani142/TIC-TAC-TOE) ·
-[Brownian Tree](https://github.com/Aavani142/Brownian_tree) ·
-[BST, Sorting & Hash Table in C](https://github.com/Aavani142/Binary-Search-Tree-Sorting-Hash-Table)
-
 ## Tech stack
 
 **Languages**
